@@ -14,7 +14,7 @@ public class Calculator {
 
     //test
 // Nadia
-// Garbo
+// 123
     public int  divide(int a, int b){
         if (b == 0){
             throw new ArithmeticException("Connot divide by zero");
